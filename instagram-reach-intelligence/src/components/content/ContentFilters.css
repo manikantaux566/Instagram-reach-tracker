@@ -1,0 +1,322 @@
+/* =========================================
+   CONTENT FILTERS
+========================================= */
+
+.content-filters {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 12px;
+
+  border: 1px solid var(--border, #25252d);
+  border-radius: 12px;
+
+  background: var(--surface, #15151a);
+
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.content-search-box {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  height: 40px;
+
+  min-width: 230px;
+  flex: 1;
+
+  padding: 0 11px;
+
+  border: 1px solid var(--border, #25252d);
+  border-radius: 8px;
+
+  background: var(--background, #0d0d11);
+
+  color: var(--text-muted, #8b8b95);
+
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background 160ms ease;
+
+  box-sizing: border-box;
+}
+
+.content-search-box:focus-within {
+  border-color: var(--accent, #8b5cf6);
+
+  background: var(--background, #0d0d11);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(139, 92, 246, 0.1);
+}
+
+.content-search-box svg {
+  flex: 0 0 auto;
+  color: #8b5cf6;
+}
+
+.content-search-box input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+
+  padding: 0;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: var(--text, #f5f5f5);
+
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.content-search-box input::placeholder {
+  color: var(--text-muted, #8b8b95);
+  opacity: 0.8;
+}
+
+.content-search-clear {
+  display: grid;
+  place-items: center;
+
+  width: 22px;
+  height: 22px;
+
+  flex: 0 0 auto;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 5px;
+
+  background: transparent;
+
+  color: var(--text-muted, #8b8b95);
+
+  cursor: pointer;
+
+  transition:
+    background 150ms ease,
+    color 150ms ease;
+}
+
+.content-search-clear:hover {
+  background: rgba(248, 113, 113, 0.1);
+  color: #f87171;
+}
+
+/* =========================================
+   FILTER LABEL
+========================================= */
+
+.content-filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  height: 40px;
+
+  padding: 0 5px;
+
+  color: var(--text-muted, #8b8b95);
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+
+  white-space: nowrap;
+}
+
+.content-filter-label svg {
+  color: #a78bfa;
+}
+
+/* =========================================
+   FILTER CONTROL
+========================================= */
+
+.content-filter-control {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  min-width: 125px;
+}
+
+.content-filter-control label {
+  padding-left: 2px;
+
+  color: var(--text-muted, #8b8b95);
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.content-filter-control select {
+  width: 100%;
+  height: 40px;
+
+  padding: 0 30px 0 10px;
+
+  border: 1px solid var(--border, #25252d);
+  border-radius: 8px;
+
+  outline: none;
+
+  background-color: var(--background, #0d0d11);
+  color: var(--text, #f5f5f5);
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    background 150ms ease;
+}
+
+.content-filter-control select:hover {
+  border-color: var(--border-strong, #353540);
+  background-color: #111117;
+}
+
+.content-filter-control select:focus {
+  border-color: var(--accent, #8b5cf6);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(139, 92, 246, 0.1);
+}
+
+.content-filter-control select option {
+  background: #15151a;
+  color: #f5f5f5;
+}
+
+/* =========================================
+   CLEAR BUTTON
+========================================= */
+
+.content-clear-filters {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  height: 40px;
+
+  flex: 0 0 auto;
+
+  padding: 0 11px;
+
+  border: 1px solid rgba(248, 113, 113, 0.18);
+  border-radius: 8px;
+
+  background: rgba(248, 113, 113, 0.06);
+
+  color: #f87171;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 150ms ease,
+    border-color 150ms ease,
+    transform 150ms ease;
+}
+
+.content-clear-filters:hover {
+  border-color: rgba(248, 113, 113, 0.3);
+  background: rgba(248, 113, 113, 0.12);
+
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .content-filters {
+    align-items: stretch;
+    flex-wrap: wrap;
+  }
+
+  .content-search-box {
+    min-width: 220px;
+    flex: 1 1 100%;
+  }
+
+  .content-filter-label {
+    height: 38px;
+  }
+
+  .content-filter-control {
+    flex: 1;
+    min-width: 140px;
+  }
+
+  .content-clear-filters {
+    margin-top: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .content-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+
+    padding: 12px;
+  }
+
+  .content-search-box {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .content-filter-label {
+    height: auto;
+
+    padding: 4px 0 0;
+  }
+
+  .content-filter-control {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .content-filter-control select {
+    width: 100%;
+  }
+
+  .content-clear-filters {
+    width: 100%;
+  }
+}

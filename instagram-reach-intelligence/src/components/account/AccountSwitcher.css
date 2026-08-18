@@ -1,0 +1,198 @@
+.account-switcher {
+    position: relative;
+    width: 100%;
+  }
+  
+  .account-switcher-trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    color: var(--text-primary);
+    cursor: pointer;
+    text-align: left;
+    transition:
+      background var(--transition-fast),
+      border-color var(--transition-fast);
+  }
+  
+  .account-switcher-trigger:hover {
+    background: var(--surface-hover);
+    border-color: var(--border-strong);
+  }
+  
+  .account-avatar {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    overflow: hidden;
+  }
+  
+  .account-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .account-avatar.small {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+  }
+  
+  .account-switcher-info {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .account-switcher-info strong,
+  .account-option-info strong {
+    color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 650;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .account-switcher-info span,
+  .account-option-info span {
+    color: var(--text-muted);
+    font-size: 10px;
+  }
+  
+  .account-chevron {
+    color: var(--text-muted);
+    transition: transform var(--transition-fast);
+  }
+  
+  .account-chevron.open {
+    transform: rotate(180deg);
+  }
+  
+  .account-dropdown-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: transparent;
+    border: 0;
+    cursor: default;
+  }
+  
+  .account-dropdown {
+    position: absolute;
+    z-index: 100;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    min-width: 250px;
+    padding: 8px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .account-dropdown-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 8px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 5px;
+  }
+  
+  .account-dropdown-header span {
+    color: var(--text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  
+  .account-dropdown-header small {
+    color: var(--text-muted);
+    font-size: 9px;
+  }
+  
+  .account-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .account-option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--text-primary);
+    cursor: pointer;
+    text-align: left;
+  }
+  
+  .account-option:hover,
+  .account-option.selected {
+    background: var(--surface-hover);
+  }
+  
+  .account-option-info {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .account-check {
+    color: var(--positive);
+  }
+  
+  .account-add-link,
+  .account-switcher-create {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 34px;
+    margin-top: 6px;
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-sm);
+    color: var(--accent);
+    background: var(--accent-soft);
+    font-size: 11px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: background var(--transition-fast);
+  }
+  
+  .account-add-link:hover,
+  .account-switcher-create:hover {
+    background: var(--surface-hover);
+  }
+  
+  @media (max-width: 700px) {
+    .account-dropdown {
+      position: fixed;
+      top: 70px;
+      left: 16px;
+      right: 16px;
+      width: auto;
+    }
+  }

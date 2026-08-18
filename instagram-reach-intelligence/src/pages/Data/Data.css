@@ -1,0 +1,674 @@
+/* =========================================
+   DATA PAGE
+========================================= */
+
+.data-page {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-bottom: 56px;
+}
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.data-message {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.data-message.success {
+  border-color: rgba(52, 211, 153, 0.2);
+  background: var(--positive-soft);
+  color: var(--positive);
+}
+
+.data-message.error {
+  border-color: rgba(251, 113, 133, 0.22);
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+
+/* =========================================
+   SUMMARY
+========================================= */
+
+.data-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.data-summary-card {
+  min-width: 0;
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--surface);
+  transition:
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.data-summary-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.summary-icon {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+}
+
+.summary-icon.accounts {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.summary-icon.active {
+  background: var(--positive-soft);
+  color: var(--positive);
+}
+
+.summary-icon.records {
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.data-summary-card > div:last-child {
+  min-width: 0;
+}
+
+.data-summary-card span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.11em;
+}
+
+.data-summary-card strong {
+  display: block;
+  margin-top: 6px;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.data-summary-card strong.summary-username {
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.data-summary-card small {
+  display: block;
+  margin-top: 5px;
+  color: var(--text-muted);
+  font-size: 9px;
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.data-section-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0 9px;
+}
+
+.data-section-label::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--border);
+}
+
+.data-section-label span {
+  color: var(--text-muted);
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.data-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.data-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.data-card-icon {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.data-card-icon.danger {
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+
+.data-card-header > div:last-child {
+  min-width: 0;
+}
+
+.data-card-content {
+  min-width: 0;
+}
+
+.panel-eyebrow {
+  display: block;
+  color: var(--text-muted);
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+.data-card h3 {
+  margin: 5px 0 5px;
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.data-card p {
+  max-width: 650px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+/* =========================================
+   ACCOUNT INPUT
+========================================= */
+
+.account-add-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.account-input {
+  height: 38px;
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-primary);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.account-input:focus-within {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.account-input > span {
+  padding-left: 11px;
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.account-input input {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 0 11px 0 3px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 10px;
+}
+
+.account-input input::placeholder {
+  color: var(--text-muted);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.data-primary-button,
+.data-danger-button,
+.data-danger-outline {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 12px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    opacity var(--transition-fast),
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.data-primary-button {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-strong);
+  color: #fff;
+}
+
+.data-primary-button:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.data-danger-button {
+  border: 1px solid rgba(251, 113, 133, 0.25);
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+
+.data-danger-button:hover:not(:disabled) {
+  background: rgba(251, 113, 133, 0.18);
+  border-color: rgba(251, 113, 133, 0.35);
+}
+
+.data-danger-outline {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.data-danger-outline:hover:not(:disabled) {
+  border-color: rgba(251, 113, 133, 0.3);
+  color: var(--negative);
+  background: var(--negative-soft);
+}
+
+.data-primary-button:disabled,
+.data-danger-button:disabled,
+.data-danger-outline:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================
+   ACCOUNT LIST
+========================================= */
+
+.account-management-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.account-management-item {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 7px 6px 9px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg-primary);
+  transition:
+    background var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.account-management-item:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+}
+
+.account-management-item.active {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.account-main-button {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.account-management-avatar {
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.account-item-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.account-item-info strong {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 10px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-item-info span {
+  color: var(--text-muted);
+  font-size: 8px;
+}
+
+.active-account-label {
+  flex-shrink: 0;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: var(--positive-soft);
+  color: var(--positive);
+  font-size: 7px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.account-delete-button {
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition:
+    color var(--transition-fast),
+    background var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.account-delete-button:hover:not(:disabled) {
+  border-color: rgba(251, 113, 133, 0.2);
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+
+.account-delete-button:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.accounts-empty {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px dashed var(--border-strong);
+  border-radius: 9px;
+  color: var(--text-muted);
+}
+
+.accounts-empty > svg {
+  color: var(--accent);
+}
+
+.accounts-empty div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.accounts-empty strong {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.accounts-empty span {
+  font-size: 8px;
+}
+
+/* =========================================
+   DATA GRID
+========================================= */
+
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.data-action-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+}
+
+.action-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.record-count {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.record-count strong {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.record-count span {
+  color: var(--text-muted);
+  font-size: 8px;
+}
+
+/* =========================================
+   DANGER ZONE
+========================================= */
+
+.danger-label span {
+  color: var(--negative);
+}
+
+.data-danger-zone {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 9px;
+  padding: 16px 18px;
+  border: 1px solid rgba(251, 113, 133, 0.18);
+  border-radius: 13px;
+  background: var(--negative-soft);
+}
+
+.danger-zone-info {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.danger-zone-icon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: rgba(251, 113, 133, 0.12);
+  color: var(--negative);
+}
+
+.danger-zone-info h3 {
+  margin: 0 0 3px;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.danger-zone-info p {
+  max-width: 620px;
+  color: var(--text-secondary);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.danger-zone-button {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .data-summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .data-summary-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .data-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .data-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .data-summary-card:last-child {
+    grid-column: auto;
+  }
+
+  .data-card {
+    padding: 15px;
+  }
+
+  .account-add-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .account-add-row .data-primary-button {
+    width: 100%;
+  }
+
+  .account-management-item {
+    min-width: 0;
+  }
+
+  .active-account-label {
+    display: none;
+  }
+
+  .action-card-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .action-card-footer .data-primary-button,
+  .action-card-footer .data-danger-button,
+  .action-card-footer .data-danger-outline {
+    width: 100%;
+  }
+
+  .data-danger-zone {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .danger-zone-info {
+    align-items: flex-start;
+  }
+
+  .danger-zone-button {
+    width: 100%;
+  }
+}
